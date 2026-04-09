@@ -1,0 +1,14 @@
+{
+"name": "AdventureWorks FP&A",
+"image": "mcr.microsoft.com/devcontainers/python:3.11",
+"features": {
+"ghcr.io/itsmechlark/features/postgresql:1": {}
+},
+"postCreateCommand": "pip install -r requirements.txt && bash .devcontainer/setup_db.sh",
+"forwardPorts": [5432],
+"remoteEnv": {
+"PGUSER": "postgres",
+"PGPASSWORD": "postgres",
+"PGDATABASE": "adventureworks"
+}
+}
